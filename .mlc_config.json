@@ -11,6 +11,9 @@
         },
         {
             "pattern": "^https://x.com/brootware"
+        },
+        {
+            "pattern": "^https://github.com/brootware/cyber-security-university/blob/main/.github/workflows/ci.yml"
         }
     ],
     "timeout": "20s",
