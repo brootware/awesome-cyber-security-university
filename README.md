@@ -278,6 +278,7 @@ Pull requests are welcome with the condition that the resource should be free! P
 * [Solr Exploiting Log4j](<https://tryhackme.com/room/solar>) - Explore CVE-2021-44228, a vulnerability in log4j affecting almost all software under the sun.
 * [Spring4Shell](<https://tryhackme.com/room/spring4shell>) - Interactive lab for exploiting Spring4Shell (CVE-2022-22965) in the Java Spring Framework.
 * [Most Recent threats](<https://tryhackme.com/module/recent-threats>) - Learn about the latest industry threats. Get hands-on experience identifying, exploiting, and mitigating critical vulnerabilities.
+* [Alpine SecDB Container CVE MCP](<https://github.com/theluckystrike/alpine-secdb-container-cve-mcp>) - Query live Alpine Linux SecDB container CVE feeds, fixed apk versions, and branch security posture over MCP.
 
 <!--lint disable double-link-->
 [↑](#contents)<!--lint enable double-link-->
