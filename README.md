@@ -103,6 +103,7 @@ Pull requests are welcome with the condition that the resource should be free! P
 * [Blue](<https://tryhackme.com/room/blue>) - Deploy & hack into a Windows machine, leveraging common misconfigurations issues.
 * [Simple CTF](<https://tryhackme.com/room/easyctf>) - Beginner level CTF.
 * [Bounty Hacker](<https://tryhackme.com/room/cowboyhacker>) - A space cowboy-themed boot to root machine.
+* [OLEG x402 Audit Tools](<https://x402.fored.id/>) - 89 pay-per-call Base USDC (x402 v2.18) security & DevSecOps audit APIs (DNS/TLS, HTTP headers, OpenAPI, Solidity, Docker/K8s, IAM, supply-chain) + 173 remote MCP tools.
 
 <!--lint disable double-link-->
 [↑](#contents)<!--lint enable double-link-->
