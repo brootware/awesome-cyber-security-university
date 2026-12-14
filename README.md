@@ -219,6 +219,7 @@ Pull requests are welcome with the condition that the resource should be free! P
 * [Wireshark two two two](<https://play.picoctf.org/practice/challenge/110?category=4&page=1&solved=0>) - Beginner packet analysis challenge.
 * [Trivial flag transfer protocol](<https://play.picoctf.org/practice/challenge/103?category=4&page=1&solved=0>) - Beginner packet analysis challenge.
 * [What Lies within](<https://play.picoctf.org/practice/challenge/74?category=4&page=2&solved=0>) - Beginner decoding analysis challenge.
+* [QuorumProof Offline Ed25519 Evidence Bundle Verifier](https://quorumproof.com/tools/offline-evidence-bundle-verifier/) - Free hands-on browser lab to verify SHA-256 and Ed25519 evidence signatures, test tamper detection in memory, and repeat checks locally with Python and OpenSSL.
 * [Illumination](<https://app.hackthebox.com/challenges/illumination>) - Medium level forensics challenge.
 * [Emo](<https://app.hackthebox.com/challenges/emo>) - Medium level forensics challenge.
 * [Obsecure](<https://app.hackthebox.com/challenges/obscure>) - Medium level forensics challenge.
