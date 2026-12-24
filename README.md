@@ -70,6 +70,7 @@ Pull requests are welcome with the condition that the resource should be free! P
 * [Hip Flask](https://tryhackme.com/room/hipflask) - An in-depth walkthrough covering pentest methodology against a vulnerable server.
 * [Practice Linux Commands](https://labex.io/courses/linux-basic-commands-practice-online) - A free course with 41 hands-on labs to practice and master the most commonly used Linux commands.
 * [WebTerm Learn](https://learn.webterm.app/en/courses) - Free Linux command line courses where each lesson ends in hands-on exercises in a simulated terminal in the browser. A free account is needed after the first lesson.
+* [npm-install-audit Browser Demo](https://cryptostrapon.github.io/npm-install-audit/demo/) - A free, interactive exercise in spotting risky install hooks and editor tasks in sample Node.js projects before running them.
 
 <!-- markdownlint-disable MD036 -->
 **Introductory CTFs to get your feet wet**<!-- markdownlint-enable MD036 -->
