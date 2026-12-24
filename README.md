@@ -203,6 +203,7 @@ Pull requests are welcome with the condition that the resource should be free! P
 * [Splunk Boss of the SOC V2](<https://cyberdefenders.org/blueteam-ctf-challenges/16>) - Splunk analysis vol 2.
 * [Splunk Boss of the SOC V3](<https://cyberdefenders.org/blueteam-ctf-challenges/8>) - Splunk analysis vol 3.
 * [Hunt Conti with Splunk](https://tryhackme.com/room/contiransomwarehgh) - An Exchange server was compromised with ransomware. Use Splunk to investigate how the attackers compromised the server.
+* [Alert Triage Test](<https://cyberjobs.cc/cybersecurity-skills-test/alert-triage>) - Ten short cases on sign-in logs, process trees, web server logs and mail checks, new every round and marked at once.
 
 <!--lint disable double-link-->
 [↑](#contents)
