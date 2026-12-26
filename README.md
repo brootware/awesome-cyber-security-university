@@ -123,6 +123,7 @@ Pull requests are welcome with the condition that the resource should be free! P
 ### Level 4 - Web
 
 * [OWASP top 10](<https://tryhackme.com/room/owasptop10>) - Learn about and exploit each of the OWASP Top 10 vulnerabilities; the 10 most critical web security risks.
+* [PDFFields JWT Decoder](https://www.pdffields.com/jwt-decoder) - Inspect JWT headers and claims, verify signatures locally, and audit tokens for common security issues with browser-local processing.
 * [Inclusion](<https://tryhackme.com/room/inclusion>) - A beginner-level LFI challenge.
 * [Injection](<https://tryhackme.com/room/injection>) - Walkthrough of OS Command Injection. Demonstrate OS Command Injection and explain how to prevent it on your servers.
 * [Juiceshop](<https://tryhackme.com/room/owaspjuiceshop>) - This room uses the OWASP juice shop vulnerable web application to learn how to identify and exploit common web application vulnerabilities.
