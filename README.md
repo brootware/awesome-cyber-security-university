@@ -189,6 +189,7 @@ Pull requests are welcome with the condition that the resource should be free! P
 * [Volatility](<https://cyberdefenders.org/blueteam-ctf-challenges/redline/>) - Intro to memory analysis with volatility.
 * [Red Line](<https://tryhackme.com/room/btredlinejoxr3d>) - Learn how to use Redline to perform memory analysis and scan for IOCs on an endpoint.
 * [Autopsy](<https://tryhackme.com/room/autopsy2ze0>) - Use Autopsy to investigate artifacts from a disk image.
+* [agents-md-appsec-starter](https://github.com/cve-fix-playbook/agents-md-appsec-starter) - MIT-licensed AGENTS.md AppSec guardrails with OSV-Scanner and OpenVEX CI workflow templates.
 
 <!--lint disable double-link-->
 [↑](#contents)<!--lint enable double-link-->
