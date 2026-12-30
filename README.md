@@ -203,6 +203,7 @@ Pull requests are welcome with the condition that the resource should be free! P
 * [Splunk Boss of the SOC V2](<https://cyberdefenders.org/blueteam-ctf-challenges/16>) - Splunk analysis vol 2.
 * [Splunk Boss of the SOC V3](<https://cyberdefenders.org/blueteam-ctf-challenges/8>) - Splunk analysis vol 3.
 * [Hunt Conti with Splunk](https://tryhackme.com/room/contiransomwarehgh) - An Exchange server was compromised with ransomware. Use Splunk to investigate how the attackers compromised the server.
+* [MockExamKit Security+ PBQ Labs](https://mockexamkit.com/security-plus-pbq-practice) - Free, zero-login browser simulations covering firewall ACL ordering, SIEM prompt-injection triage, RBAC separation of duties, and CVSS vs. EPSS/KEV vulnerability prioritization (plus 65+ SY0-801 practice questions).
 
 <!--lint disable double-link-->
 [↑](#contents)
